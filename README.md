@@ -4,6 +4,15 @@ This is a [homebrew](https://brew.sh) [tap](https://docs.brew.sh/Taps) for my pr
 
 ## Installables
 
+[slackmoji](https://github.com/peterldowns/slackmoji)
+
+```bash
+brew install peterldowns/tap/slackmoji
+# or
+brew tap peterldowns/tap
+brew install slackmoji
+```
+
 [pgmigrate](https://github.com/peterldowns/pgmigrate)
 
 ```bash
