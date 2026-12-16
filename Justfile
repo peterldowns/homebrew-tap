@@ -13,6 +13,7 @@ update:
   ./update.sh Formula/nix-search-cli.rb nix-search-cli nix-search
   ./update.sh Formula/localias.rb localias localias
   ./update.sh Formula/pgmigrate.rb pgmigrate pgmigrate
+  ./update.sh Formula/slackmoji.rb slackmoji slackmoji
 
 test-install formula_name:
   #!/usr/bin/env bash
